@@ -1,0 +1,34 @@
+.calculator {
+  width: 250px;
+ 
+  margin: 50px auto;
+  text-align: center;
+  border: 3px solid black;
+  padding: 3px;
+  background-color: aqua;
+}
+
+.calculator input {
+  width: 240px;
+  height: 40px;
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.calculator .buttons {
+   
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 3px;
+  
+}
+
+.calculator button {
+  padding: 15px;
+  font-size: 16px;
+   border-radius: 50%;
+}
+.delete-btn {
+  grid-column: span ;
+  color: black;
+}
